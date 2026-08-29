@@ -54,10 +54,7 @@ class WhoAmI:
   <a href="https://github.com/search?q=user%3Alouuispy+plotly"><img alt="Plotly" src="https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white"></a>
   <a href="https://github.com/search?q=user%3Alouuispy+sklearn"><img alt="Scikit-Learn" src="https://img.shields.io/badge/Scikit_Learn-F7931E?logo=scikit-learn&logoColor=white"></a>
   <a href="https://github.com/search?q=user%3Alouuispy+opencv"><img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white"></a>
-  <a href="https://github.com/search?q=user%3Alouuispy+tensorflow"><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white"></a>
-  <a href="https://github.com/search?q=user%3Alouuispy+keras"><img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white"></a>
   <a href="https://github.com/search?q=user%3Alouuispy+langchain"><img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white"></a>
-  <a href="https://github.com/search?q=user%3Alouuispy+django"><img alt="Django" src="https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white"></a>
   <a href="https://github.com/search?q=user%3Alouuispy+streamlit"><img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white"></a>
 </p>
 

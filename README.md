@@ -22,7 +22,7 @@
       <p>I also have experience teaching <strong>Generative AI</strong>, translating technical concepts into hands-on projects and learning experiences.</p>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/cat-cyberpunk-vertical.gif" alt="Neon green cyberpunk alley with a cat overlooking the city" width="260" />
+      <img src="./assets/cat-cyberpunk-vertical.gif" alt="Neon green cyberpunk alley with a cat overlooking the city" height="200" />
     </td>
   </tr>
 </table>

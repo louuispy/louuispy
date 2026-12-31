@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="./assets/cat-cyberpunk.gif" alt="Neon green cyberpunk alley with a cat overlooking the city" width="100%" />
-  <br />
   <img src="./assets/terminal-header.svg" alt="LOUUISPY — AI and Data Systems" width="100%" />
   <br />
   <a href="https://github.com/louuispy"><img src="https://img.shields.io/badge/GITHUB-LOUUISPY-b7ff38?style=for-the-badge&labelColor=080d09&logo=github&logoColor=b7ff38" alt="GitHub" /></a>
@@ -16,11 +14,18 @@
 
 ## `01 // PROFILE`
 
-I’m **Luís Henrique**, an undergraduate student in **Digital Media and Systems at the Federal University of Ceará (UFC)**, Brazil. I work mainly with **Python** and explore how data, machine learning and generative AI can be turned into useful systems.
-
-My interests sit at the intersection of **Machine Learning, Computer Vision, Data Science and Generative AI**. I enjoy investigating problems, understanding what is happening inside a model, and building practical experiments — from data analysis and prediction to vision prototypes and RAG applications.
-
-I also have experience teaching **Generative AI**, translating technical concepts into hands-on projects and learning experiences.
+<table width="100%">
+  <tr>
+    <td width="60%" valign="top">
+      <p>I’m <strong>Luís Henrique</strong>, an undergraduate student in <strong>Digital Media and Systems at the Federal University of Ceará (UFC)</strong>, Brazil. I work mainly with <strong>Python</strong> and explore how data, machine learning and generative AI can be turned into useful systems.</p>
+      <p>My interests sit at the intersection of <strong>Machine Learning, Computer Vision, Data Science and Generative AI</strong>. I enjoy investigating problems, understanding what is happening inside a model, and building practical experiments — from data analysis and prediction to vision prototypes and RAG applications.</p>
+      <p>I also have experience teaching <strong>Generative AI</strong>, translating technical concepts into hands-on projects and learning experiences.</p>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/cat-cyberpunk-vertical.gif" alt="Neon green cyberpunk alley with a cat overlooking the city" width="260" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="./assets/neural-network.svg" alt="Animated neural network signal path" width="100%" />

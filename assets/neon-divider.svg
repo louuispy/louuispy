@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="30" viewBox="0 0 1100 30" role="img" aria-label="Animated lime signal divider">
+  <defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#b7ff38" stop-opacity="0"/><stop offset=".5" stop-color="#b7ff38"/><stop offset="1" stop-color="#b7ff38" stop-opacity="0"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <path d="M0 15H1100" stroke="#6d913f" stroke-opacity=".38"/>
+  <path d="M0 15H1100" stroke="url(#line)" stroke-width="2" stroke-dasharray="120 980" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="1100" to="0" dur="4.2s" repeatCount="indefinite"/></path>
+  <circle cy="15" r="3" fill="#d8ff9b" filter="url(#glow)"><animate attributeName="cx" values="0;1100" dur="4.2s" repeatCount="indefinite"/></circle>
+  <path d="M8 5V25M1092 5V25" stroke="#b7ff38" stroke-opacity=".65"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="245" viewBox="0 0 1100 245" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal boot sequence</title>
+  <desc id="desc">Dark terminal panel with green code lines, blinking cursor, animated progress bars and system status.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b1510"/><stop offset="1" stop-color="#050907"/></linearGradient>
+    <filter id="softGlow"><feGaussianBlur stdDeviation="2.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#b7ff38" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1098" height="243" rx="12" fill="url(#panel)" stroke="#6f9c37" stroke-opacity=".65"/>
+  <rect x="1" y="1" width="1098" height="34" rx="12" fill="#111d14"/>
+  <path d="M1 35H1099" stroke="#769f42" stroke-opacity=".45"/>
+  <circle cx="22" cy="18" r="5" fill="#ff5f57"/><circle cx="42" cy="18" r="5" fill="#ffbd2e"/><circle cx="62" cy="18" r="5" fill="#28c840"/>
+  <text x="550" y="22" text-anchor="middle" font-family="monospace" font-size="11" fill="#9ab58a" letter-spacing="2">/dev/louuispy/terminal — bash</text>
+  <rect x="0" y="35" width="1100" height="210" fill="url(#scan)"/>
+  <g font-family="monospace" font-size="15">
+    <text x="34" y="68" fill="#b7ff38">louis@cyberdeck</text><text x="176" y="68" fill="#d7e8c9">:</text><text x="188" y="68" fill="#a2d76a">~</text><text x="201" y="68" fill="#d7e8c9">$ whoami</text>
+    <text x="34" y="98" fill="#829b7c">&gt; </text><text x="55" y="98" fill="#d7e8c9">AI &amp; Data Science student @ UFC</text>
+    <text x="34" y="128" fill="#b7ff38">louis@cyberdeck</text><text x="176" y="128" fill="#d7e8c9">:</text><text x="188" y="128" fill="#a2d76a">~</text><text x="201" y="128" fill="#d7e8c9">$ load --focus</text>
+    <text x="34" y="158" fill="#829b7c">[</text><text x="46" y="158" fill="#b7ff38">OK</text><text x="70" y="158" fill="#829b7c">]</text><text x="88" y="158" fill="#d7e8c9"> machine_learning   </text>
+    <text x="320" y="158" fill="#829b7c">[</text><text x="332" y="158" fill="#b7ff38">OK</text><text x="356" y="158" fill="#829b7c">]</text><text x="374" y="158" fill="#d7e8c9"> computer_vision   </text>
+    <text x="605" y="158" fill="#829b7c">[</text><text x="617" y="158" fill="#b7ff38">OK</text><text x="641" y="158" fill="#829b7c">]</text><text x="659" y="158" fill="#d7e8c9"> generative_ai</text>
+    <text x="34" y="200" fill="#b7ff38">louis@cyberdeck</text><text x="176" y="200" fill="#d7e8c9">:</text><text x="188" y="200" fill="#a2d76a">~</text><text x="201" y="200" fill="#d7e8c9">$</text>
+    <rect x="220" y="184" width="9" height="19" fill="#b7ff38" filter="url(#softGlow)"><animate attributeName="opacity" values="1;0;1" dur=".95s" repeatCount="indefinite"/></rect>
+  </g>
+  <g transform="translate(830 69)">
+    <text x="0" y="0" fill="#809b71" font-family="monospace" font-size="10" letter-spacing="2">CORE SYSTEMS</text>
+    <g fill="#b7ff38" opacity=".92">
+      <rect x="0" y="18" width="210" height="5" rx="2"><animate attributeName="width" values="130;194;130" dur="4.5s" repeatCount="indefinite"/></rect>
+      <rect x="0" y="39" width="170" height="5" rx="2" opacity=".65"><animate attributeName="width" values="75;156;75" dur="5.1s" repeatCount="indefinite"/></rect>
+      <rect x="0" y="60" width="190" height="5" rx="2" opacity=".42"><animate attributeName="width" values="115;180;115" dur="3.8s" repeatCount="indefinite"/></rect>
+    </g>
+    <g fill="#8ba67b" font-family="monospace" font-size="9"><text x="0" y="88">DATA INPUT</text><text x="0" y="109">MODEL LAYER</text><text x="0" y="130">INFERENCE LOOP</text></g>
+    <circle cx="218" cy="20" r="4" fill="#b7ff38" filter="url(#softGlow)"><animate attributeName="opacity" values=".25;1;.25" dur="1.4s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

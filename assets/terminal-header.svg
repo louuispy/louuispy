@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="270" viewBox="0 0 1100 270" role="img" aria-labelledby="title desc">
+  <title id="title">LOUUISPY — AI and Data Systems</title>
+  <desc id="desc">A lime green cyberpunk terminal interface with a blinking cursor, scanline, system readouts and neon grid.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07100b"/><stop offset="1" stop-color="#020504"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b7ff38" stop-opacity="0"/><stop offset=".5" stop-color="#b7ff38" stop-opacity=".7"/><stop offset="1" stop-color="#b7ff38" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a8ff35" stroke-opacity=".075" stroke-width="1"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="clip"><rect x="1" y="1" width="1098" height="268" rx="13"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1100" height="270" fill="url(#bg)"/>
+    <rect width="1100" height="270" fill="url(#grid)"/>
+    <path d="M0 226H1100M0 48H1100" stroke="#b7ff38" stroke-opacity=".16"/>
+    <path d="M760 0L610 270M900 0L750 270M1040 0L890 270" stroke="#b7ff38" stroke-opacity=".055"/>
+    <g opacity=".34" fill="#b7ff38" font-family="monospace" font-size="10">
+      <text x="800" y="38">0x4C 0x4F 0x55 0x49 0x53</text><text x="800" y="56">SIGNAL :: 10110010 01001101</text><text x="800" y="74">NODE :: FORTALEZA / BR</text>
+      <text x="800" y="208">LATENCY  12ms</text><text x="800" y="224">UPLINK   STABLE</text>
+    </g>
+    <g font-family="monospace">
+      <text x="40" y="35" font-size="11" fill="#a6d86b" letter-spacing="3">LOUUISPY // PERSONAL NODE 07</text>
+      <circle cx="1060" cy="31" r="4" fill="#b7ff38" filter="url(#glow)"><animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/></circle>
+      <text x="1045" y="51" fill="#a6d86b" font-size="8" text-anchor="end" letter-spacing="2">ONLINE</text>
+      <text x="42" y="122" fill="#d8ffad" font-size="46" font-weight="700" letter-spacing="-1">AI / DATA SYSTEMS</text>
+      <text x="45" y="158" fill="#b7ff38" font-size="15" letter-spacing="3">BUILDING INTELLIGENCE FROM SIGNALS.</text>
+      <text x="45" y="196" fill="#8ca57a" font-size="12">PYTHON  /  MACHINE LEARNING  /  COMPUTER VISION  /  GENERATIVE AI</text>
+      <text x="45" y="247" fill="#b7ff38" font-size="11" letter-spacing="2">[ UFC • DIGITAL MEDIA &amp; SYSTEMS • BRAZIL ]</text>
+      <rect x="45" y="210" width="9" height="16" rx="1" fill="#b7ff38"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+    </g>
+    <rect x="0" y="0" width="1100" height="3" fill="url(#beam)" opacity=".85"><animate attributeName="y" values="-3;270;-3" dur="7s" repeatCount="indefinite"/></rect>
+    <path d="M25 16H95M25 16V42M1075 254H1005M1075 254V228" stroke="#b7ff38" stroke-width="1.5" opacity=".8"/>
+    <path d="M0 263H1100" stroke="#b7ff38" stroke-opacity=".65" stroke-width="1"/>
+  </g>
+  <rect x="1" y="1" width="1098" height="268" rx="13" fill="none" stroke="#8dff31" stroke-opacity=".65" stroke-width="1.5"/>
+</svg>

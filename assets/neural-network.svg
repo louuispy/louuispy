@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="155" viewBox="0 0 1100 155" role="img" aria-labelledby="title desc">
+  <title id="title">Neural network signal</title>
+  <desc id="desc">A lime green neural network diagram with pulsing nodes and data signals moving across connected layers.</desc>
+  <defs>
+    <filter id="g"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="1" y="1" width="1098" height="153" rx="12" fill="#050a07" stroke="#426326" stroke-opacity=".8"/>
+  <text x="28" y="28" fill="#b7ff38" font-family="monospace" font-size="10" letter-spacing="2">NEURAL PATH // SIGNAL PROPAGATION</text>
+  <g stroke="#87c44a" stroke-opacity=".34" stroke-width="1.2" fill="none">
+    <path d="M88 78L218 52L350 40L490 72L630 43L780 65L930 48L1030 78"/><path d="M88 78L218 108L350 116L490 72L630 112L780 91L930 108L1030 78"/>
+    <path d="M218 52L350 116M218 108L350 40M350 40L490 72M350 116L490 72M490 72L630 43M490 72L630 112M630 43L780 91M630 112L780 65M780 65L930 108M780 91L930 48"/>
+  </g>
+  <g fill="#b7ff38" filter="url(#g)">
+    <circle cx="88" cy="78" r="5"><animate attributeName="r" values="4;7;4" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="218" cy="52" r="4"><animate attributeName="opacity" values=".35;1;.35" dur="1.9s" repeatCount="indefinite"/></circle><circle cx="218" cy="108" r="4"><animate attributeName="opacity" values="1;.35;1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="350" cy="40" r="4"><animate attributeName="r" values="3;6;3" dur="2.1s" repeatCount="indefinite"/></circle><circle cx="350" cy="116" r="4"><animate attributeName="opacity" values=".35;1;.35" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="490" cy="72" r="7"><animate attributeName="r" values="6;9;6" dur="1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="630" cy="43" r="4"><animate attributeName="opacity" values="1;.35;1" dur="2.3s" repeatCount="indefinite"/></circle><circle cx="630" cy="112" r="4"><animate attributeName="r" values="3;6;3" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="65" r="4"><animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="780" cy="91" r="4"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="930" cy="48" r="4"><animate attributeName="r" values="3;6;3" dur="2.1s" repeatCount="indefinite"/></circle><circle cx="930" cy="108" r="4"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="1030" cy="78" r="5"><animate attributeName="r" values="4;7;4" dur="2.6s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#a0b58d" font-family="monospace" font-size="9" text-anchor="middle"><text x="88" y="139">INPUT</text><text x="350" y="139">FEATURES</text><text x="490" y="139">MODEL</text><text x="780" y="139">INFERENCE</text><text x="1030" y="139">OUTPUT</text></g>
+  <circle r="3.5" fill="#e0ffb8" filter="url(#g)"><animateMotion dur="4.5s" repeatCount="indefinite" path="M88 78L218 52L350 40L490 72L630 43L780 65L930 48L1030 78"/></circle>
+  <circle r="3" fill="#e0ffb8" filter="url(#g)"><animateMotion dur="5.2s" begin="1s" repeatCount="indefinite" path="M88 78L218 108L350 116L490 72L630 112L780 91L930 108L1030 78"/></circle>
+</svg>

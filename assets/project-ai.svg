@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="88" viewBox="0 0 320 88" role="img" aria-label="AI systems module">
+  <rect x="1" y="1" width="318" height="86" rx="8" fill="#08110b" stroke="#86bd3e" stroke-opacity=".7"/><path d="M12 15H36V73H12M308 15H284V73H308" fill="none" stroke="#b7ff38" stroke-opacity=".8"/>
+  <g fill="#b7ff38" font-family="monospace"><text x="50" y="34" font-size="10" letter-spacing="2">MODULE 01</text><text x="50" y="59" font-size="18" font-weight="bold">AI SYSTEMS</text></g>
+  <g stroke="#7ba64a" fill="none"><path d="M235 23L252 33L269 23M235 23V43L252 53L269 43V23M252 33V53"/></g>
+  <circle cx="252" cy="33" r="3" fill="#d9ff9b"><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" repeatCount="indefinite"/></circle>
+</svg>

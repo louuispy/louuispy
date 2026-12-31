@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="88" viewBox="0 0 320 88" role="img" aria-label="Data science module">
+  <rect x="1" y="1" width="318" height="86" rx="8" fill="#08110b" stroke="#86bd3e" stroke-opacity=".7"/><path d="M12 15H36V73H12M308 15H284V73H308" fill="none" stroke="#b7ff38" stroke-opacity=".8"/>
+  <g fill="#b7ff38" font-family="monospace"><text x="50" y="34" font-size="10" letter-spacing="2">MODULE 03</text><text x="50" y="59" font-size="18" font-weight="bold">DATA SCIENCE</text></g>
+  <g fill="#b7ff38"><rect x="232" y="48" width="8" height="18" opacity=".45"/><rect x="245" y="37" width="8" height="29" opacity=".7"><animate attributeName="height" values="18;29;18" dur="2.1s" repeatCount="indefinite"/><animate attributeName="y" values="48;37;48" dur="2.1s" repeatCount="indefinite"/></rect><rect x="258" y="25" width="8" height="41" opacity=".9"><animate attributeName="height" values="31;41;31" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="35;25;35" dur="2.8s" repeatCount="indefinite"/></rect></g>
+</svg>

@@ -1,9 +1,10 @@
 <div align="center">
   <img src="./assets/terminal-header.svg" alt="LOUUISPY — AI and Data Systems" width="100%" />
   <br />
+  <br>
   <a href="https://github.com/louuispy"><img src="https://img.shields.io/badge/GITHUB-LOUUISPY-b7ff38?style=for-the-badge&labelColor=080d09&logo=github&logoColor=b7ff38" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/luishenrique-ia/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-b7ff38?style=for-the-badge&labelColor=080d09&logo=linkedin&logoColor=b7ff38" alt="LinkedIn" /></a>
-  <a href="mailto:louis.study.jobs@gmail.com"><img src="https://img.shields.io/badge/EMAIL-TRANSMIT-b7ff38?style=for-the-badge&labelColor=080d09&logo=gmail&logoColor=b7ff38" alt="Email" /></a>
+  <a href="mailto:louis.study.jobs@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND EMAIL-b7ff38?style=for-the-badge&labelColor=080d09&logo=gmail&logoColor=b7ff38" alt="Email" /></a>
 </div>
 
 <img src="./assets/neon-divider.svg" alt="Animated neon signal divider" width="100%" />
@@ -14,15 +15,15 @@
 
 ## `01 // PROFILE`
 
-<table width="100%">
+<table width="100%" border="0">
   <tr>
     <td width="60%" valign="top">
-      <p>I’m <strong>Luís Henrique</strong>, an undergraduate student in <strong>Digital Media and Systems at the Federal University of Ceará (UFC)</strong>, Brazil. I work mainly with <strong>Python</strong> and explore how data, machine learning and generative AI can be turned into useful systems.</p>
-      <p>My interests sit at the intersection of <strong>Machine Learning, Computer Vision, Data Science and Generative AI</strong>. I enjoy investigating problems, understanding what is happening inside a model, and building practical experiments — from data analysis and prediction to vision prototypes and RAG applications.</p>
+      <p>I’m <strong>Luís Henrique</strong>, an undergraduate student in <br> <strong>Digital Media and Systems at the Federal University of Ceará (UFC)</strong>, Brazil.<br>I work mainly with <strong>Python</strong> and explore how data, machine learning and generative AI can be turned into useful systems.</p>
+      <p>My interests sit at the intersection of <strong>Machine Learning, Computer Vision, <br>Data Science and Generative AI</strong>.<br>I enjoy investigating problems, understanding what is happening inside a model, and building practical experiments — from data analysis and prediction to vision prototypes and RAG applications.</p>
       <p>I also have experience teaching <strong>Generative AI</strong>, translating technical concepts into hands-on projects and learning experiences.</p>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/cat-cyberpunk-vertical.gif" alt="Neon green cyberpunk alley with a cat overlooking the city" height="200" />
+      <img src="./assets/cat-cyberpunk-vertical.gif" alt="Neon green cyberpunk alley with a cat overlooking the city" height="400" />
     </td>
   </tr>
 </table>
@@ -41,7 +42,6 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Multimodal RAG CLI](https://github.com/louuispy/multimodal-rag-cli-gt)** | A command-line RAG assistant that uses PDFs, YouTube transcripts and images as knowledge sources, retrieving relevant context before generating answers. Developed as a teaching project for the Geração Tech GenAI course. | `Python` `LangChain` `Gemini` `InMemoryVectorStore` `uv` |
 | **[AssistantAI — PDF & YouTube Chatbot](https://github.com/louuispy/Chatbot-with-PDF-reader)** · [Live demo](https://assistant-ai-chatbot.streamlit.app/) | A Python chatbot that answers questions using uploaded PDF files and YouTube videos, with an option for general questions as well. | `Python` `Streamlit` `LangChain` |
 | **[Hand Detection & Tracking](https://github.com/louuispy/Hand-Detection-Tracking)** | Real-time hand detection through a webcam, with hand-landmark extraction and tracking. | `Python` `OpenCV` `MediaPipe` |
 | **[Sentiment Analysis on X/Twitter](https://github.com/louuispy/NLP-Analise-de-Sentimentos)** | An NLP project that analyzes sentiment in comments and text collected from X (formerly Twitter). | `Python` `Pandas` `spaCy` `NumPy` |

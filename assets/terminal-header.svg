@@ -21,9 +21,9 @@
       <text x="40" y="35" font-size="11" fill="#a6d86b" letter-spacing="3">LOUUISPY // PERSONAL NODE 07</text>
       <circle cx="1060" cy="31" r="4" fill="#b7ff38" filter="url(#glow)"><animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/></circle>
       <text x="1045" y="51" fill="#a6d86b" font-size="8" text-anchor="end" letter-spacing="2">ONLINE</text>
-      <text x="42" y="122" fill="#d8ffad" font-size="46" font-weight="700" letter-spacing="-1">AI / DATA SYSTEMS</text>
-      <text x="45" y="158" fill="#b7ff38" font-size="15" letter-spacing="3">BUILDING INTELLIGENCE FROM SIGNALS.</text>
-      <text x="45" y="196" fill="#8ca57a" font-size="12">PYTHON  /  MACHINE LEARNING  /  COMPUTER VISION  /  GENERATIVE AI</text>
+      <text x="42" y="122" fill="#d8ffad" font-size="46" font-weight="700" letter-spacing="-1">HI! I'M LUÍS HENRIQUE</text>
+      <text x="45" y="158" fill="#b7ff38" font-size="15" letter-spacing="3">AI / DATA SYSTEMS</text>
+      <text x="45" y="196" fill="#8ca57a" font-size="12">PYTHON  /  GENERATIVE AI  /  MACHINE LEARNING  /  DEEP LEARNING  /  COMPUTER VISION  </text>
       <text x="45" y="247" fill="#b7ff38" font-size="11" letter-spacing="2">[ UFC • DIGITAL MEDIA &amp; SYSTEMS • BRAZIL ]</text>
       <rect x="45" y="210" width="9" height="16" rx="1" fill="#b7ff38"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
     </g>
